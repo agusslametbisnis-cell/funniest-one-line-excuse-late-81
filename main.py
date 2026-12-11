@@ -20,6 +20,7 @@ assert 1 <= len(EXCUSE) <= 120, f"excuse is {len(EXCUSE)} characters"
 assert "\n" not in EXCUSE, "entry must be a single line"
 assert EXCUSE.strip(), "entry must not be only white space"
 assert "http" not in EXCUSE.lower(), "no links allowed"
+assert EXCUSE.endswith("."), "excuse should land as a complete sentence"
 
 
 def main() -> None:
